@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Novedades</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="text-gray-800 bg-gray-100 dark:bg-gray-900 transition-colors duration-300">
+
+    <!-- HEADER -->
+    <header class="bg-white dark:bg-gray-900 sticky top-0 z-50 shadow-sm dark:shadow-md transition-colors duration-300">
+        <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="Index.html" class="font-bold text-2xl text-gray-900 dark:text-white">VOLA</a>
+            
+            <nav class="hidden md:flex flex-grow justify-center gap-8 text-sm font-semibold">
+                <a href="hombres.html" class="text-gray-800 hover:text-gray-600 dark:text-gray-200 dark:hover:text-white transition-colors">Hombre</a>
+                <a href="mujeres.html" class="text-gray-800 hover:text-gray-600 dark:text-gray-200 dark:hover:text-white transition-colors">Mujer</a>
+                <a href="novedades.html" class="text-gray-800 hover:text-gray-600 dark:text-gray-200 dark:hover:text-white transition-colors">Novedades</a>
+
+            <div class="flex items-center space-x-4">
+                <!-- Botón alternar tema -->
+                <button id="theme-toggle" class="text-gray-600 hover:text-gray-800 dark:text-gray-400 dark:hover:text-white focus:outline-none transition-colors">
+                    <svg id="theme-toggle-light-icon" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                    <svg id="theme-toggle-dark-icon" class="hidden h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                    </svg>
+                </button>
+
+                <!-- Otros botones (sin cambios) -->
+                <button class="text-gray-600 hover:text-gray-800 dark:text-gray-400 dark:hover:text-white focus:outline-none transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                </button>
+                <button class="text-gray-600 hover:text-gray-800 dark:text-gray-400 dark:hover:text-white focus:outline-none transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                    </svg>
+                </button>
+                <button class="text-gray-600 hover:text-gray-800 dark:text-gray-400 dark:hover:text-white focus:outline-none transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.182 1.701.707 1.701H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                </button>
+                <button class="md:hidden text-gray-600 hover:text-gray-800 dark:text-gray-400 dark:hover:text-white focus:outline-none transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="container mx-auto px-4 mt-8">
+        <div class="relative w-full h-64 md:h-80 rounded-lg overflow-hidden shadow-lg">
+            <img src="https://pixnio.com/free-images/2020/04/06/2020-04-06-10-07-50.jpg" class="absolute inset-0 w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-black bg-opacity-40 flex flex-col justify-center items-center text-center p-4">
+                <h1 class="text-white text-3xl md:text-5xl font-bold mb-3">Novedades VELO</h1>
+                <p class="text-white text-base md:text-xl mb-6 max-w-2xl">Descubre lo más reciente en calzado deportivo, moda urbana y accesorios para tu estilo de vida activo.</p>
+                <a href="#productos" class="bg-white text-gray-900 font-semibold py-3 px-8 rounded-full shadow-md hover:bg-gray-200 transition">Ver novedades</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE NOVEDADES -->
+    <section id="productos" class="container mx-auto px-4 mt-16">
+        <h2 class="text-3xl font-bold text-center mb-10">Últimos lanzamientos</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+            <!-- Producto 1 -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md hover:scale-105 transition-transform overflow-hidden">
+                <img src="https://i.pinimg.com/736x/5c/ff/4e/5cff4efd5edc54873c243928b17f39c2.jpg" class="w-full h-48 object-contain bg-gray-100 dark:bg-gray-700 p-4" />
+                <div class="p-5">
+                    <h3 class="font-semibold text-lg text-gray-900 dark:text-gray-100">Zapatillas ProRun X</h3>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm mt-1">Diseñadas para velocidad y estabilidad en cada paso.</p>
+                    <p class="text-gray-900 dark:text-gray-100 font-bold mt-3">$160</p>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md hover:scale-105 transition-transform overflow-hidden">
+                <img src="https://i.pinimg.com/1200x/8f/69/02/8f6902de274a91b3acac6358befabbee.jpg" class="w-full h-48 object-contain bg-gray-100 dark:bg-gray-700 p-4" />
+                <div class="p-5">
+                    <h3 class="font-semibold text-lg text-gray-900 dark:text-gray-100">Fall/Winter Women</h3>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm mt-1">Confort premium para tu día a día.</p>
+                    <p class="text-gray-900 dark:text-gray-100 font-bold mt-3">$95</p>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md hover:scale-105 transition-transform overflow-hidden">
+                <img src="https://i.pinimg.com/1200x/a3/69/45/a36945697d3f1492cfa6134228b2e717.jpg" class="w-full h-48 object-contain bg-gray-100 dark:bg-gray-700 p-4" />
+                <div class="p-5">
+                    <h3 class="font-semibold text-lg text-gray-900 dark:text-gray-100">Evolutions Shoes</h3>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm mt-1">Cómodos y seguros</p>
+                    <p class="text-gray-900 dark:text-gray-100 font-bold mt-3">$130</p>
+                </div>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md hover:scale-105 transition-transform overflow-hidden">
+                <img src="https://i.pinimg.com/1200x/37/15/7f/37157fa087903035603daae8f56a8eb2.jpg" class="w-full h-48 object-contain bg-gray-100 dark:bg-gray-700 p-4" />
+                <div class="p-5">
+                    <h3 class="font-semibold text-lg text-gray-900 dark:text-gray-100">2024 Men's Thick Sole High-Top</h3>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm mt-1">Grandes y ligeros con estilo para tu día a día.</p>
+                    <p class="text-gray-900 dark:text-gray-100 font-bold mt-3">$60</p>
+                </div>
+            </div>
+
+            <!-- Producto 5 -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md hover:scale-105 transition-transform overflow-hidden">
+                <img src="https://i.pinimg.com/1200x/a0/9b/73/a09b739acf6435796d17dc8412b72026.jpg" class="w-full h-48 object-contain bg-gray-100 dark:bg-gray-700 p-4" />
+                <div class="p-5">
+                    <h3 class="font-semibold text-lg text-gray-900 dark:text-gray-100">Men's boots spring/autumn</h3>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm mt-1">Comodidad y estilo.</p>
+                    <p class="text-gray-900 dark:text-gray-100 font-bold mt-3">$45</p>
+                </div>
+            </div>
+
+            <!-- Producto 6 -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md hover:scale-105 transition-transform overflow-hidden">
+                <img src="https://i.pinimg.com/1200x/fd/d3/23/fdd3237191d14511b4580172b9c47d3c.jpg" class="w-full h-48 object-contain bg-gray-100 dark:bg-gray-700 p-4" />
+                <div class="p-5">
+                    <h3 class="font-semibold text-lg text-gray-900 dark:text-gray-100">Teenagers' Outdoor</h3>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm mt-1">Zapatos resistentes para exterior.</p>
+                    <p class="text-gray-900 dark:text-gray-100 font-bold mt-3">$35</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-300 mt-20 py-12">
+        <!-- Footer igual al tuyo -->
+    </footer>
+
+    <!-- SCRIPT: Tema claro/oscuro -->
+    <script>
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const lightIcon = document.getElementById('theme-toggle-light-icon');
+        const darkIcon = document.getElementById('theme-toggle-dark-icon');
+
+        // Inicializar tema
+        if(localStorage.getItem('theme') === 'dark' || 
+           (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+            lightIcon.classList.add('hidden');
+            darkIcon.classList.remove('hidden');
+        }
+
+        // Alternar tema
+        themeToggleBtn.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+            lightIcon.classList.toggle('hidden');
+            darkIcon.classList.toggle('hidden');
+            localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+        });
+    </script>
+</body>
+</html>
